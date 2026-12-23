@@ -1,0 +1,4 @@
+node_modules
+goals.db
+dist
+goals.db*
